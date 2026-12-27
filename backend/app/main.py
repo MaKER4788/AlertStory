@@ -30,3 +30,7 @@ def health():
 @app.get("/")
 def root():
     return {"service": "AlertStory", "version": "1.0.0"}
+
+@app.get("/api/ping")
+def ping():
+    return {"message": "backend is working"}

@@ -85,7 +85,6 @@ cp .env.example .env
 docker compose up -d
 ```
 
-Docker is not installed on this machine. Install Docker Desktop, then run the command above. The `docker-compose.yml` is committed for reproducibility.
 
 ### 2. Backend
 
